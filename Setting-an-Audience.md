@@ -4,12 +4,12 @@ Currently, this plugin can set a user's audience whenever they click on links. A
 
 To insert a link that sets the audience parameter, click on the Link button in the Wysiwyg toolbar:
 
-[img placeholder]
+[[/images/InsertLink.jpg|Inserting a link]]
 
-Then, click on the cog wheel icon to open the advanced options:
+Then, click on the link options button to open the advanced options:
 
-[img placeholder]
+[[/images/LinkOptions.jpg|Opening the Link options]]
 
 Once the advanced options panel is open, you can select the audience you would like the user to be set to and hit update:
 
-[img placeholder]
+[[/images/SelectAudience.jpg|Selecting an audience]]
